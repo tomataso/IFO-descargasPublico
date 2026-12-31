@@ -1,9 +1,9 @@
 {
-    "version":  "0.7.6",
-    "build":  "5.6",
+    "version":  "0.7.7",
+    "build":  "5.7",
     "date":  "2026-12-31",
-    "file":  "IFO_V0_7_6_build_5_6.zip",
+    "file":  "IFO_V0_7_7_build_5_7.zip",
     "parts":  2,
-    "size":  149001828,
-    "sha256":  "ee305a1aaefaf4c8dac09681aec7d73295980eb18c280cbd8997b88dfb234468"
+    "size":  149002591,
+    "sha256":  "24f7070d01b68ebc99e4769601d7157f613c1385145411795f446b7c4ef97d35"
 }
